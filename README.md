@@ -124,7 +124,7 @@ I am interested in collaborating on:
 - Full-stack software engineering
 - Research paper reproduction
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/rohan-reddy-94a706204)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/rohan-reddy-garlapati)
 
 ---
 
